@@ -1,0 +1,6 @@
+# Copy this file to ".dev.vars" for local testing with: npx wrangler pages dev .
+# Never upload .dev.vars anywhere. It is listed in .gitignore.
+RESEND_API_KEY=re_xxxxxxxxxxxxxxxxx
+BOOKING_FROM_EMAIL=EASY 686 Website <bookings@easy686.com>
+BOOKING_TO_EMAIL=easy686management@gmail.com
+# TURNSTILE_SECRET_KEY=
